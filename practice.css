@@ -1,0 +1,61 @@
+.headerBox {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    margin-top: 0px;
+}
+
+.main{
+    background-color: rgb(188, 216, 206);
+    height: 700px;
+}
+.logo{
+    color:#54BD95;
+    margin-left: 50px;
+}
+
+.Generallink, h1 {
+    display: flex;
+    gap: 100px;
+    margin: 30px 50px 0px 0px;
+}
+
+h1 {
+    margin: 25px;
+}
+.link1 {
+    display: flex;
+    gap: 40px;
+}
+
+.login, .signup, .link{
+    text-decoration: none;
+}
+
+.semibutton1, .semibutton2 {
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.heroBox {
+    display: flex;
+    justify-content: space-between;
+    margin: 7px 50px 10px 80px;
+}
+.bottomText {
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: 20px;
+}
+
+.Box1 {
+    background-color: white;
+    width: 150px;
+    border-radius: 10px;
+    height: 50px;
+    position: relative;
+    bottom: 350px;
+    right: 100px;
+}
